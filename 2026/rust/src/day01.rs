@@ -23,4 +23,6 @@ pub fn part1() {
 
 pub fn part2() {
     println!("Running day 1 part 2");
+
+    // Part 1 also printed enough for part 2
 }
