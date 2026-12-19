@@ -1,5 +1,5 @@
-# advent-of-code-2020
+# advent-of-code
 
-Home for my 2020 Advent of Code solutions
+Home for my Advent of Code solutions
 
 I'm trying to solve each puzzle quickly, which typically means pretty messy code. Don't judge me too harshly.
