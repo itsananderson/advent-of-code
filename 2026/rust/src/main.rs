@@ -2,6 +2,8 @@ use std::env;
 
 mod day01;
 mod day02;
+mod day03;
+
 mod utils;
 
 fn main() {
@@ -13,6 +15,8 @@ fn main() {
             "1b" => day01::part2(),
             "2a" => day02::part1(),
             "2b" => day02::part2(),
+            "3a" => day03::part1(),
+            "3b" => day03::part2(),
             _ => println!("I don't know how to run day {}", day),
         }
     } else {
