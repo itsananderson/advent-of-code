@@ -1,5 +1,3 @@
-use std::cmp;
-
 use super::utils;
 
 use utils::file;
@@ -34,7 +32,7 @@ fn score_path(file_path: &str) {
 
     for line in lines {
         let mut score = 0;
-        let mut a = 'r';
+        let mut a: char;
         let mut b = 'r';
         let parts: Vec<char> = line.trim().chars().collect();
 
@@ -72,11 +70,6 @@ pub fn part2() {
     println!("Character counts: {:?}", char_counts);
 
     let r_count = char_counts.get(&'r').unwrap_or(&0);
-    let o_count = char_counts.get(&'o').unwrap_or(&0);
-    let y_count = char_counts.get(&'y').unwrap_or(&0);
-    let g_count = char_counts.get(&'g').unwrap_or(&0);
-    let b_count = char_counts.get(&'b').unwrap_or(&0);
-    let v_count = char_counts.get(&'v').unwrap_or(&0);
 
     let char_order = vec!['v', 'b', 'g', 'y', 'o'];
 

@@ -1,5 +1,3 @@
-use std::cmp;
-
 use super::utils;
 
 use utils::file;
@@ -128,8 +126,8 @@ pub fn part2() {
         // "day03-sample15.txt",
         // "day03-sample16.txt",
         // "day03-sample17.txt",
-        // "day03-sample18.txt",
-        "day03-input1.txt",
+        "day03-sample18.txt",
+        // "day03-input1.txt",
         ];
 
     let paths = inputs.iter().map(|f| path::artifact_path(f)).collect::<Vec<String>>();
